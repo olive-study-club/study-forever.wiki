@@ -1,1 +1,1 @@
-Welcome to the study-forever wiki!
+[이번주 주제](https://github.com/olive-study-club/study-forever/wiki/%EC%9D%B4%EB%B2%88%EC%A3%BC-%EC%A3%BC%EC%A0%9C)
