@@ -1,1 +1,1 @@
-[이번주 주제](https://github.com/olive-study-club/study-forever/wiki/%EC%9D%B4%EB%B2%88%EC%A3%BC-%EC%A3%BC%EC%A0%9C)
+[벌금 현황판](https://github.com/olive-study-club/study-forever/wiki/%EB%B2%8C%EA%B8%88-%ED%98%84%ED%99%A9%ED%8C%90)
