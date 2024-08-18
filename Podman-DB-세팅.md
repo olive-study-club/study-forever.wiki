@@ -19,3 +19,11 @@
     - `podman start mysql-container`
     - `podman exec -it mysql-container bash`
     - `mysql -u root -p`
+
+
+***
+
+### 숙제
+1. `oliveyoung` Database 만들기
+2. 올리브원DB의 `TS_TR_HEADER`, `TS_TR_TENDER` 테이블 동일하게 만들기
+3. 데이터 최소 20개씩 집어넣기 (같은 값 X)
