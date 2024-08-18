@@ -18,4 +18,4 @@
 8. MySQL 접속
     - `podman start mysql-container`
     - `podman exec -it mysql-container bash`
-    - mysql -u root -p`
+    - `mysql -u root -p`
