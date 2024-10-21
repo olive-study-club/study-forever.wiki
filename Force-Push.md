@@ -11,13 +11,11 @@
           ``` 
 
     2. vi 창과 같이 rebase 명령어가 실행이 된다 
-        - ![](2024-10-06-07-30-26.png)
         - 1의 commit 에 2,3, 의 commit가 필요한 경우 아래와 같이 변경한다
         - ```
            pick -> S (squash)
           ```
-        - ![](2024-10-06-07-33-47.png)
-        - :wp 를 눌러 저장 및 종료를 한다
+        - :wq 를 눌러 저장 및 종료를 한다
 
 
     3. 커밋 메시지 수정하기
@@ -27,7 +25,7 @@
     4. rebase 후 PUSH하기
         - reposiory 의 원래 브랜치로 push 한다
         - ```
-           git push origin -f
+           git push --force origin [브랜치명] 
           ```
 
 - Rebase Flow 
